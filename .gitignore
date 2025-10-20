@@ -1,0 +1,10 @@
+venv/
+*.db
+__pycache__/
+.pytest_cache
+*.pyc
+*.pyo
+
+# Настройки IDE
+.vscode/
+.idea
